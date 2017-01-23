@@ -1,5 +1,3 @@
-Welcome to the jpog_model_repacker wiki!
-
 ### v0.0.5-alpha Unifying User Interfaces [complete]
 * Material IO library
 * Central UI
