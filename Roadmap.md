@@ -13,6 +13,7 @@
 
 ### v0.2.0-beta
 * FBX based IO to make the Blender and JPOG file formats have a stronger similarity to allow for better conversion
+* No dependency on buggy jassimp
 
 ### v0.2.1-beta Armature Alterations
 * Merging armature positions, rotations, and scaling from Blender models
