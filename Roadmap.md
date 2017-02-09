@@ -2,12 +2,18 @@
 * Material IO library
 * Central UI
 
+### v0.1.0-alpha Animation and large carnivore hotfix [complete]
+* Small bug in animation processing fixed
+* Split complex rigs up to allow them to work with the JPOG format
+
 ### v0.2.0-beta Pipeline Processor
 * Pipeline system and UI
 * Automated material export and merge
-* Split complex rigs up to allow them to work with the JPOG format
 
-### v0.2.1-beta Rescaling Returns
+### v0.2.1-beta Level of Detail Generation
+* Regenerate levels of detail for meshes
+
+### v0.2.2-beta Rescaling Returns
 * Pipeline element for single bone scaling similar to hex-based editing
 * Pipeline element for applying global scaling to a model
 
